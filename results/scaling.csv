@@ -1,0 +1,5 @@
+taille,binaires,clients,milp_temps_s,milp_statut,ecart_borne_pct,milp_cout_MEUR,borne_inf_MEUR,nsga2_temps_s,nsga2_cout_MEUR,ecart_nsga2_vs_milp_pct,points_pareto_nsga2
+S,605,30,4.2,optimal,0.01,22.9537,22.952,7.5,23.0398,0.38,400
+M,2686,80,61.0,optimal,0.01,46.3925,46.3882,8.5,47.017,1.35,400
+L,10499,200,120.4,limite de temps,0.38,98.0394,97.6683,11.2,100.733,2.75,400
+XL,32859,400,121.7,limite de temps,1.37,195.0426,192.3793,9.3,199.4214,2.25,400
